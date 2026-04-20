@@ -11,7 +11,7 @@
   "dependencies": {
     "@microlink/react": "^5.5.18",
     "@radix-ui/react-slot": "^1.0.2",
-    "axios": "^1.6.7",
+    "axios": "^1.15.0",
     "class-variance-authority": "^0.7.0",
     "firebase": "^10.8.1",
     "firebase-admin": "^12.0.0",
